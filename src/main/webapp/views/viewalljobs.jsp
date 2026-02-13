@@ -17,8 +17,6 @@
     <link rel="stylesheet" type="text/css" href="style.css">
 </head>
 <body>
-
-
 <nav class="navbar navbar-expand-lg navbar-light bg-warning">
     <div class="container">
         <a class="navbar-brand fs-1 fw-medium" href="#">ldapX69 Job Portal Web App</a>
